@@ -1,5 +1,5 @@
 """Generates carousel JSON with Gemini (free tier). Course lessons use no search; the news track uses Google Search grounding."""
-import json, os, re, datetime, html
+import json, os, re, time, datetime, html
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 import requests
@@ -82,18 +82,27 @@ def _gemini(system, prompt, search=False):
         body["generationConfig"]["responseMimeType"] = "application/json"
     last = ""
     for model in list(_candidates()):
-        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                          params={"key": key}, json=body, timeout=180)
-        if r.ok:
-            global _MODELS
-            _MODELS = [model] + [m for m in _MODELS if m != model]  # remember the one that works
-            parts = r.json()["candidates"][0]["content"]["parts"]
-            return "".join(p.get("text", "") for p in parts)
-        last = f"{model}: {r.status_code} {r.text[:200]}"
-        print("Gemini model skipped ->", last)
-        if r.status_code not in (400, 403, 404, 429, 500, 503):
-            break
-    raise RuntimeError("Gemini call failed. " + last)
+        for attempt in range(3):  # busy / slow model: wait and retry, then move to the next model
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  params={"key": key}, json=body, timeout=100)
+            except requests.exceptions.RequestException as e:  # timeout, connection reset...
+                last = f"{model}: {type(e).__name__}"
+                print("Gemini request failed ->", last)
+                time.sleep(10)
+                continue
+            if r.ok:
+                global _MODELS
+                _MODELS = [model] + [m for m in _MODELS if m != model]  # remember the one that works
+                parts = r.json()["candidates"][0]["content"]["parts"]
+                return "".join(p.get("text", "") for p in parts)
+            last = f"{model}: {r.status_code} {r.text[:200]}"
+            print("Gemini model problem ->", last)
+            if r.status_code in (429, 500, 503):
+                time.sleep(20 * (attempt + 1))
+                continue
+            break  # 400/403/404: this model cannot be used (not on free tier, wrong feature...) -> next model
+    raise RuntimeError("Gemini call failed on every model. Last error: " + last)
 
 
 def _parse(text):
@@ -174,7 +183,7 @@ def feed_items(days=3):
     items = []
     for url in CFG.get("news_feeds", []):
         try:
-            r = requests.get(url, timeout=25, headers={"User-Agent": "Mozilla/5.0 (DigiiradaBot)"})
+            r = requests.get(url, timeout=25, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "application/rss+xml, application/xml, text/xml, */*"})
             r.raise_for_status()
             root = ET.fromstring(r.content)
         except Exception as e:
