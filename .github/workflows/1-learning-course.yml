@@ -1,0 +1,69 @@
+name: 1 - Digiirada Learning Course (0 to end)
+
+on:
+  schedule:
+    - cron: "30 3 * * *"   # 09:00 IST daily
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: "Use the built-in sample lesson (no Gemini needed, good for first test)"
+        type: boolean
+        default: false
+      lesson:
+        description: 'Optional: force a lesson number (leave empty for the next lesson)'
+        type: string
+        default: ''
+
+concurrency:
+  group: carousel-course
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    # Manual runs always work. The daily schedule only runs when repo variable AUTO_RUN is 'true'.
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.AUTO_RUN == 'true' }}
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Build slides
+        id: build
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.sample }}" = "true" ]; then EXTRA="$EXTRA --sample"; fi
+          if [ -n "${{ inputs.lesson }}" ]; then EXTRA="$EXTRA --lesson ${{ inputs.lesson }}"; fi
+          python -m bot.run build --track course $EXTRA
+
+      - name: Send to Telegram
+        if: steps.build.outputs.skip != 'true'
+        run: python -m bot.run send --dir "${{ steps.build.outputs.dir }}"
+
+      - name: Keep slides as a backup (14 days)
+        if: steps.build.outputs.skip != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: slides-course
+          path: ${{ steps.build.outputs.dir }}
+          retention-days: 14
+
+      - name: Save progress
+        if: steps.build.outputs.skip != 'true'
+        run: |
+          git config user.name "digiirada-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "course progress [skip ci]"
+          git pull --rebase -q || true
+          git push
