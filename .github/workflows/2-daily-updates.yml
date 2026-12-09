@@ -1,0 +1,52 @@
+name: 2 - Digiirada Daily Marketing Updates
+
+on:
+  schedule:
+    - cron: "30 12 * * *"   # 18:00 IST daily
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Optional special update, e.g. 'Google March core update' or 'Google spam update'. Leave empty for the normal daily roundup."
+        type: string
+        default: ''
+
+concurrency:
+  group: carousel-news
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    # Manual runs always work. The daily schedule only runs when repo variable AUTO_RUN is 'true'.
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.AUTO_RUN == 'true' }}
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Build slides
+        id: build
+        run: |
+          python -m bot.run build --track news --topic "${{ inputs.topic }}"
+
+      - name: Send to Telegram
+        if: steps.build.outputs.skip != 'true'
+        run: python -m bot.run send --dir "${{ steps.build.outputs.dir }}"
+
+      - name: Keep slides as a backup (14 days)
+        if: steps.build.outputs.skip != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: slides-news
+          path: ${{ steps.build.outputs.dir }}
+          retention-days: 14
