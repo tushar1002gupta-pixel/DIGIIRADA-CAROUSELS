@@ -1,0 +1,568 @@
+{
+ "modules": [
+  {
+   "name": "Foundations",
+   "lessons": [
+    {
+     "title": "What is Digital Marketing?",
+     "focus": "definition, why it matters, 8 channels overview, owned/earned/paid"
+    },
+    {
+     "title": "Marketing Funnel & Customer Journey",
+     "focus": "awareness to loyalty, example with a local cafe, which channel fits which stage"
+    },
+    {
+     "title": "Customer Persona, USP & Positioning",
+     "focus": "how to write a persona, USP examples, positioning for a small Indian business"
+    },
+    {
+     "title": "Digital Marketing Metrics 101",
+     "focus": "CTR, CPC, CPM, CPL, CAC, ROAS, conversion rate with simple formulas and examples"
+    },
+    {
+     "title": "Careers & Skills in Digital Marketing",
+     "focus": "roles (SEO, performance, social, email, analyst), skills to build, freelancing vs job, no salary claims"
+    },
+    {
+     "title": "Setting Goals: SMART & KPIs",
+     "focus": "goal setting, KPI vs vanity metrics, a simple 30-day plan template"
+    },
+    {
+     "title": "Types of Digital Marketing Businesses",
+     "focus": "local business, B2B, D2C, services, creators and how marketing differs for each"
+    }
+   ]
+  },
+  {
+   "name": "AI for Marketers: ChatGPT, Claude & Prompting",
+   "lessons": [
+    {
+     "title": "AI Tools Every Marketer Should Know",
+     "focus": "ChatGPT, Claude, Gemini, Perplexity, Canva AI: what each is good at, free vs paid, how to choose"
+    },
+    {
+     "title": "How to Use ChatGPT for Marketing",
+     "focus": "setting up, chats, projects, custom instructions, 10 marketing uses with examples"
+    },
+    {
+     "title": "How to Use Claude for Marketing",
+     "focus": "what Claude is good at (long documents, writing, analysis), projects, files, simple workflows"
+    },
+    {
+     "title": "Prompting Basics: the 5-Part Prompt",
+     "focus": "role, task, context, format, constraints; bad vs good prompt examples"
+    },
+    {
+     "title": "Advanced Prompting Techniques",
+     "focus": "examples (few-shot), step-by-step thinking, templates, iterating, asking AI to critique"
+    },
+    {
+     "title": "AI for Research, Content & Ideas",
+     "focus": "competitor research, content calendars, ad copy, keyword ideas, with human review rules"
+    },
+    {
+     "title": "AI for Images, Video & Design",
+     "focus": "Canva, CapCut, AI image and video tools for creatives, copyright and disclosure cautions"
+    },
+    {
+     "title": "Build Your Own AI Marketing Workflow",
+     "focus": "a repeatable daily workflow combining AI tools, checklists, mistakes to avoid"
+    }
+   ]
+  },
+  {
+   "name": "Website & Landing Pages",
+   "lessons": [
+    {
+     "title": "Domain, Hosting & Website Basics",
+     "focus": "domain vs hosting, WordPress vs website builders, what a beginner needs"
+    },
+    {
+     "title": "Anatomy of a High-Converting Landing Page",
+     "focus": "headline, proof, offer, CTA, form, trust signals"
+    },
+    {
+     "title": "Website Speed, Mobile & UX Basics",
+     "focus": "Core Web Vitals in simple words, mobile first, common UX mistakes"
+    },
+    {
+     "title": "Conversion Rate Optimisation (CRO)",
+     "focus": "A/B testing, heatmaps, simple CRO checklist"
+    }
+   ]
+  },
+  {
+   "name": "SEO",
+   "lessons": [
+    {
+     "title": "How Search Engines Work",
+     "focus": "crawl, index, rank, what Google looks for, in simple words"
+    },
+    {
+     "title": "Keyword Research Step by Step",
+     "focus": "search intent, long-tail, free tools, how to pick keywords"
+    },
+    {
+     "title": "On-Page SEO Checklist",
+     "focus": "title, meta, headings, content, internal links, images, URL"
+    },
+    {
+     "title": "Technical SEO for Beginners",
+     "focus": "sitemap, robots.txt, indexing, site speed, schema, Search Console"
+    },
+    {
+     "title": "Off-Page SEO & Backlinks",
+     "focus": "what backlinks are, safe ways to earn them, what to avoid"
+    },
+    {
+     "title": "On-Page vs Off-Page vs Technical SEO",
+     "focus": "clear comparison table, who does what, how the three work together"
+    },
+    {
+     "title": "Local SEO & Google Business Profile",
+     "focus": "GBP setup, reviews, NAP, local keywords, Maps ranking tips"
+    },
+    {
+     "title": "SEO Tools & Reporting",
+     "focus": "Search Console, GA4, free vs paid tools, a monthly SEO report format"
+    },
+    {
+     "title": "Search Intent Deep Dive",
+     "focus": "informational, commercial, transactional, navigational; mapping pages to intent"
+    },
+    {
+     "title": "Topic Clusters & Pillar Pages",
+     "focus": "content hubs, internal linking, building topical authority"
+    },
+    {
+     "title": "Content Audits & Refreshing Old Posts",
+     "focus": "what to keep, merge, update, delete; a simple audit sheet"
+    },
+    {
+     "title": "Google Core Updates & Spam Updates Explained",
+     "focus": "what they are, how to check impact in Search Console, what to do and not do"
+    },
+    {
+     "title": "E-E-A-T & Helpful Content",
+     "focus": "experience, expertise, authority, trust; practical signals to add"
+    },
+    {
+     "title": "Schema Markup in Simple Words",
+     "focus": "FAQ, product, local business schema, testing tools"
+    },
+    {
+     "title": "International & Multilingual SEO Basics",
+     "focus": "hreflang idea, Hindi vs English content, regional targeting"
+    },
+    {
+     "title": "SEO for E-commerce Stores",
+     "focus": "category pages, product pages, faceted navigation basics, reviews"
+    }
+   ]
+  },
+  {
+   "name": "AI Search: AEO & GEO",
+   "lessons": [
+    {
+     "title": "What is AEO and GEO?",
+     "focus": "answer engines, AI overviews, being cited in AI answers, how it differs from SEO"
+    },
+    {
+     "title": "How to Get Cited in AI Answers",
+     "focus": "clear answers, structured content, entities, FAQs, trust signals"
+    }
+   ]
+  },
+  {
+   "name": "Content Marketing & Copywriting",
+   "lessons": [
+    {
+     "title": "Content Strategy & Pillars",
+     "focus": "pillars, formats, calendar, repurposing"
+    },
+    {
+     "title": "Copywriting Basics: Hooks, AIDA & PAS",
+     "focus": "formulas with examples, headline writing"
+    },
+    {
+     "title": "Blogging & Long-form Content",
+     "focus": "structure, research, SEO writing, updating old posts"
+    },
+    {
+     "title": "Video & Short-form Content Basics",
+     "focus": "hooks in 3 seconds, scripting, editing apps, posting rhythm"
+    },
+    {
+     "title": "Hashtags & Captions Strategy",
+     "focus": "3-tier hashtag mix, caption structure, keywords in captions, what to avoid"
+    }
+   ]
+  },
+  {
+   "name": "Social Media Marketing",
+   "lessons": [
+    {
+     "title": "Social Media Strategy from Scratch",
+     "focus": "platform choice, goals, audience, content mix"
+    },
+    {
+     "title": "Instagram Growth Basics",
+     "focus": "profile optimisation, carousels, reels, stories, hashtags, consistency"
+    },
+    {
+     "title": "Reels & Short Video Hooks that Work",
+     "focus": "hook formulas, retention, captions, trending audio caution"
+    },
+    {
+     "title": "LinkedIn for Personal Branding",
+     "focus": "profile, content types, networking, posting plan"
+    },
+    {
+     "title": "YouTube Basics for Marketers",
+     "focus": "channel setup, titles, thumbnails, SEO, shorts"
+    },
+    {
+     "title": "Community Management & Engagement",
+     "focus": "replying, DMs, UGC, handling negative comments"
+    }
+   ]
+  },
+  {
+   "name": "Marketing Psychology & Strategy",
+   "lessons": [
+    {
+     "title": "Marketing Psychology Basics",
+     "focus": "social proof, scarcity, anchoring, reciprocity with ethical examples"
+    },
+    {
+     "title": "Storytelling for Brands",
+     "focus": "story structure, brand voice, examples for small businesses"
+    },
+    {
+     "title": "Brand Building vs Performance Marketing",
+     "focus": "difference, when each works, balancing both"
+    },
+    {
+     "title": "Pricing, Offers & Promotions",
+     "focus": "discounts, bundles, urgency done honestly, offer design"
+    },
+    {
+     "title": "Competitor Analysis Step by Step",
+     "focus": "tools, what to compare, a simple competitor sheet"
+    },
+    {
+     "title": "Customer Reviews & Social Proof Systems",
+     "focus": "collecting, showing and using reviews and testimonials"
+    }
+   ]
+  },
+  {
+   "name": "Google Ads",
+   "lessons": [
+    {
+     "title": "Google Ads Account Structure",
+     "focus": "account, campaign, ad group, ad, how it is organised"
+    },
+    {
+     "title": "Search Campaigns Step by Step",
+     "focus": "keywords, match types, ad copy, assets, negatives"
+    },
+    {
+     "title": "Google Ads Budgeting",
+     "focus": "how to set a daily budget, how much to start with, budget splitting, common budget mistakes"
+    },
+    {
+     "title": "Google Ads Bidding Strategies",
+     "focus": "manual CPC, maximise clicks, conversions, target CPA, target ROAS, when to use which"
+    },
+    {
+     "title": "Quality Score & Ad Rank",
+     "focus": "what affects Quality Score, ad rank, how to improve it"
+    },
+    {
+     "title": "Display, YouTube & Performance Max Basics",
+     "focus": "what each does, when to use, beginner cautions"
+    },
+    {
+     "title": "Conversion Tracking Setup",
+     "focus": "why it matters, tags, GA4 import, testing conversions"
+    },
+    {
+     "title": "Search Terms Report & Negative Keywords",
+     "focus": "how to clean wasted spend, weekly routine"
+    },
+    {
+     "title": "Ad Copy Testing & Responsive Search Ads",
+     "focus": "headlines, descriptions, pinning, testing method"
+    },
+    {
+     "title": "Google Shopping & Merchant Center Basics",
+     "focus": "feed, product data, Shopping campaigns, common disapprovals"
+    },
+    {
+     "title": "Remarketing & Audience Strategies",
+     "focus": "audience lists, exclusions, frequency, privacy basics"
+    },
+    {
+     "title": "Performance Max Done Right",
+     "focus": "assets, signals, brand exclusions, when to avoid"
+    },
+    {
+     "title": "Google Ads Reporting & Optimisation Routine",
+     "focus": "daily, weekly, monthly checklist, what to change and what to leave"
+    }
+   ]
+  },
+  {
+   "name": "Meta Ads",
+   "lessons": [
+    {
+     "title": "Meta Ads Manager Basics",
+     "focus": "structure, 6 objectives, Business Manager, pixel intro"
+    },
+    {
+     "title": "Audiences: Core, Custom, Lookalike",
+     "focus": "how to build each, Advantage+ basics"
+    },
+    {
+     "title": "Creatives that Convert",
+     "focus": "formats, hooks, testing 3 creatives, ad fatigue"
+    },
+    {
+     "title": "Meta Pixel, CAPI & Tracking",
+     "focus": "events, Conversions API in simple words, debugging"
+    },
+    {
+     "title": "Optimising & Scaling Meta Campaigns",
+     "focus": "learning phase, metrics to watch, when to scale or kill"
+    },
+    {
+     "title": "Meta Ads for Lead Generation",
+     "focus": "lead forms vs landing pages, lead quality, WhatsApp click-to-chat ads"
+    },
+    {
+     "title": "Meta Ads for E-commerce",
+     "focus": "catalog, dynamic ads, retargeting funnel, creative testing"
+    },
+    {
+     "title": "Creative Testing Framework",
+     "focus": "hooks, angles, formats, how many ads to test, reading results"
+    },
+    {
+     "title": "LinkedIn Ads Basics",
+     "focus": "B2B targeting, lead gen forms, budgets, when it makes sense"
+    },
+    {
+     "title": "YouTube Ads Basics",
+     "focus": "formats, targeting, creative tips, measuring view vs conversion"
+    },
+    {
+     "title": "Ad Policies & Account Safety",
+     "focus": "common rejections, restricted categories, avoiding bans"
+    }
+   ]
+  },
+  {
+   "name": "E-commerce",
+   "lessons": [
+    {
+     "title": "What is E-commerce?",
+     "focus": "definition, how online selling works, key players, why it keeps growing, in simple words"
+    },
+    {
+     "title": "Types of E-commerce: B2C, B2B, C2C, D2C",
+     "focus": "each type explained with Indian examples, how marketing differs"
+    },
+    {
+     "title": "E-commerce Business Models",
+     "focus": "own store, marketplace seller, dropshipping, private label, inventory vs no inventory, pros and cons"
+    },
+    {
+     "title": "Selling on Amazon & Flipkart: Basics",
+     "focus": "seller account, listing, fees concept, reviews, ranking basics, marketplace ads overview"
+    },
+    {
+     "title": "Own Store Basics: Shopify & WooCommerce",
+     "focus": "platform choice, store setup steps, payments, shipping, must-have pages"
+    },
+    {
+     "title": "Product Research & Pricing",
+     "focus": "finding demand, margins, competitor check, pricing logic"
+    },
+    {
+     "title": "E-commerce Marketing Funnel",
+     "focus": "traffic, product page, cart, checkout, retention; where each channel fits"
+    },
+    {
+     "title": "Logistics, COD & Returns in India",
+     "focus": "shipping partners, COD risks, RTO reduction, returns policy basics"
+    }
+   ]
+  },
+  {
+   "name": "Email, WhatsApp & Automation",
+   "lessons": [
+    {
+     "title": "Email Marketing Basics",
+     "focus": "list building, lead magnets, tools, deliverability, consent"
+    },
+    {
+     "title": "Email Automation & Flows",
+     "focus": "welcome, abandoned cart, nurture flows with examples"
+    },
+    {
+     "title": "WhatsApp Business Marketing",
+     "focus": "WhatsApp Business app vs API, catalog, broadcast rules, opt-in"
+    },
+    {
+     "title": "CRM & Marketing Automation Basics",
+     "focus": "what a CRM is, lead stages, simple automations, free tools"
+    },
+    {
+     "title": "Lead Nurturing & Follow-up Systems",
+     "focus": "sequence design, timing, follow-up scripts"
+    }
+   ]
+  },
+  {
+   "name": "Analytics & Tracking",
+   "lessons": [
+    {
+     "title": "Google Analytics 4 Basics",
+     "focus": "events, sessions, reports, conversions in simple words"
+    },
+    {
+     "title": "UTM Parameters & Campaign Tracking",
+     "focus": "how to build UTMs, naming rules, reading results"
+    },
+    {
+     "title": "Google Tag Manager Basics",
+     "focus": "tags, triggers, variables, a first setup"
+    },
+    {
+     "title": "Dashboards with Looker Studio",
+     "focus": "connecting data, simple dashboard, client-ready reporting"
+    },
+    {
+     "title": "GA4 Funnels & Explorations",
+     "focus": "funnel exploration, path analysis, finding drop-offs"
+    },
+    {
+     "title": "Attribution Models Explained",
+     "focus": "last click vs data-driven, assisted conversions, why numbers differ across tools"
+    },
+    {
+     "title": "A/B Testing Properly",
+     "focus": "hypothesis, sample size idea, test duration, common mistakes"
+    },
+    {
+     "title": "Client Reporting That Gets You Retained",
+     "focus": "weekly/monthly report format, insights over numbers"
+    },
+    {
+     "title": "Marketing Dashboards for Business Owners",
+     "focus": "what an owner wants to see, simple KPI dashboard"
+    }
+   ]
+  },
+  {
+   "name": "Influencer, Affiliate & Growth",
+   "lessons": [
+    {
+     "title": "Influencer Marketing Basics",
+     "focus": "types of creators, finding, briefing, measuring"
+    },
+    {
+     "title": "Affiliate Marketing Basics",
+     "focus": "how it works, networks, commission logic, disclosure"
+    },
+    {
+     "title": "Online Reputation Management",
+     "focus": "reviews, handling criticism, brand monitoring, crisis basics"
+    },
+    {
+     "title": "Growth Loops, Referrals & Retention",
+     "focus": "retention, referrals, loyalty, basic growth experiments"
+    }
+   ]
+  },
+  {
+   "name": "Business & Industry Playbooks",
+   "lessons": [
+    {
+     "title": "Digital Marketing for Restaurants & Cafes",
+     "focus": "local SEO, Instagram, Zomato/Swiggy visibility, offers"
+    },
+    {
+     "title": "Digital Marketing for Clinics & Doctors",
+     "focus": "trust, local SEO, ads policy cautions, appointment funnel"
+    },
+    {
+     "title": "Digital Marketing for Coaching & Education",
+     "focus": "lead funnels, webinars, WhatsApp follow-up, proof"
+    },
+    {
+     "title": "Digital Marketing for Real Estate",
+     "focus": "lead gen, site visits, ads and follow-up system"
+    },
+    {
+     "title": "Digital Marketing for Fashion & D2C Brands",
+     "focus": "creative-led ads, UGC, retention, marketplaces"
+    },
+    {
+     "title": "Digital Marketing for B2B & Services",
+     "focus": "LinkedIn, case studies, outbound basics, long sales cycles"
+    }
+   ]
+  },
+  {
+   "name": "Campaign Planning & Career",
+   "lessons": [
+    {
+     "title": "Plan a Full Digital Marketing Campaign",
+     "focus": "goal, audience, budget split, channels, calendar, KPIs, a one-page plan template"
+    },
+    {
+     "title": "Digital Marketing Budget Planning",
+     "focus": "how to split budget across channels, testing budget, ROI thinking"
+    },
+    {
+     "title": "Build Your Digital Marketing Portfolio",
+     "focus": "projects to show, case-study format, free practice projects"
+    },
+    {
+     "title": "Digital Marketing Resume & Interview Prep",
+     "focus": "resume points, common questions, practice tasks"
+    },
+    {
+     "title": "Freelancing: Find and Win Your First Client",
+     "focus": "niche, outreach, proposal, pricing logic, contracts basics"
+    },
+    {
+     "title": "Client Onboarding & Briefing",
+     "focus": "questions to ask, kickoff checklist, access setup"
+    },
+    {
+     "title": "Proposals, Pricing & Contracts",
+     "focus": "service packages, retainers vs projects, scope control"
+    },
+    {
+     "title": "Managing Multiple Clients with Tools & SOPs",
+     "focus": "task tools, SOP templates, automation"
+    },
+    {
+     "title": "Handling Bad Results & Difficult Clients",
+     "focus": "communication, resetting expectations, when to walk away"
+    },
+    {
+     "title": "Building a Personal Brand as a Marketer",
+     "focus": "LinkedIn and Instagram plan, content ideas, proof of work"
+    },
+    {
+     "title": "Your 90-Day Roadmap & Next Steps",
+     "focus": "recap of the whole course, a practical roadmap, how to keep learning"
+    }
+   ]
+  }
+ ]
+}

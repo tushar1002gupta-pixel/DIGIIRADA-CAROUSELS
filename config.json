@@ -1,0 +1,28 @@
+{
+ "handle": "@digiirada",
+ "brand_name": "Digiirada",
+ "course_name": "Digital Marketing Course",
+ "language_style": "Simple English with light Hinglish words (e.g. 'seedha point', 'dhyan se', 'chalo shuru karte hain'). Short sentences. Friendly senior-to-beginner tone.",
+ "audience": "Indian beginners, students and small business owners who want to learn digital marketing from zero",
+ "colors": {
+  "bg": "#FBF6EA",
+  "grid": "#F1E9D3",
+  "ink": "#0B0B0B",
+  "blue": "#1F4FE0",
+  "yellow": "#FFD93B",
+  "teal": "#1BB6C9",
+  "card": "#FFFFFF",
+  "border": "#E4D9BC",
+  "muted": "#5B5B5B"
+ },
+ "gemini_model": "",
+ "max_hashtags": 5,
+ "news_feeds": [
+  "https://searchengineland.com/feed",
+  "https://www.searchenginejournal.com/feed/",
+  "https://blog.google/products/ads-commerce/rss/",
+  "https://blog.google/products/search/rss/",
+  "https://about.fb.com/news/feed/",
+  "https://www.socialmediatoday.com/feeds/news/"
+ ]
+}

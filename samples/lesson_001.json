@@ -1,0 +1,35 @@
+{
+  "title": "What is Digital Marketing?",
+  "caption": "Digital marketing sirf 'ads chalana' nahi hai. Ye 8 channels ka system hai jo business ko online customers tak pahunchata hai.\n\nIs course mein hum ZERO se start karke poora digital marketing sikhenge, ek carousel = ek lesson.\n\nSave karo, aur comment karo: aap kis business ke liye seekh rahe ho?",
+  "hashtags": ["digitalmarketing", "digitalmarketingcourse", "learndigitalmarketing", "digitalmarketingindia", "seo", "socialmediamarketing", "digiirada"],
+  "next_title": "Marketing Funnel & Customer Journey",
+  "slides": [
+    {"type": "cover", "kicker": "Free course · Lesson 1", "title": "Digital Marketing", "highlight": "Zero se Hero", "subtitle": "Kya hai digital marketing aur har business ko iski zaroorat kyun hai?"},
+    {"type": "callout", "heading": "Simple definition", "statement": "Digital marketing = business ko online promote karna, taaki attention, leads aur sales aaye.", "points": ["Customer buy karne se pehle Google par search karta hai", "Wo Instagram aur YouTube par roz scroll karta hai", "Wo call nahi, WhatsApp par baat karta hai", "Isliye business ko wahin dikhna padta hai jahan customer hai"]},
+    {"type": "cards", "heading": "8 channels", "highlight": "you must know", "items": [
+      {"title": "SEO", "text": "Google aur Maps se free organic traffic"},
+      {"title": "Paid Ads", "text": "Targeted audience tak fast reach"},
+      {"title": "Social Media", "text": "Attention aur community banana"},
+      {"title": "Content", "text": "Educate karke trust banana"},
+      {"title": "Email", "text": "Follow-up aur repeat customers"},
+      {"title": "WhatsApp", "text": "Direct chat, quick conversion"},
+      {"title": "Influencers", "text": "Creators ke through reach"},
+      {"title": "Analytics", "text": "Results measure aur improve karna"}]},
+    {"type": "table", "heading": "Owned, Earned, Paid", "headers": ["Type", "Example"], "rows": [
+      ["Owned", "Website, blog, email list, Instagram page. Control aapka."],
+      ["Earned", "Reviews, shares, press, SEO rankings. Doosre dete hain."],
+      ["Paid", "Google Ads, Meta Ads, influencer fees. Aap reach kharidte ho."]], "footer": "Owned + Earned + Paid = Growth"},
+    {"type": "cards", "heading": "The funnel", "highlight": "in one cafe", "items": [
+      {"title": "Awareness", "text": "Ek Reel dekhkar log cafe ke baare mein jaante hain"},
+      {"title": "Consideration", "text": "Reviews, menu aur photos check karte hain"},
+      {"title": "Conversion", "text": "Table book karte hain ya order dete hain"},
+      {"title": "Loyalty", "text": "WhatsApp offer se wapas aate hain"}]},
+    {"type": "table", "heading": "Traditional vs digital", "headers": ["Point", "Digital advantage"], "rows": [
+      ["Targeting", "Age, city, interest ke hisaab se exact audience"],
+      ["Measuring", "Clicks, leads aur sales ka clear data"],
+      ["Budget", "Chhote budget se shuru karke test kar sakte ho"],
+      ["Speed", "Campaign kuch ghanton mein live ho jata hai"]]},
+    {"type": "callout", "heading": "Beginner myths", "statement": "Digital marketing ke liye bada budget ya coding nahi, sahi system chahiye.", "points": ["Myth: sirf followers badhana hi marketing hai", "Myth: ads chalao aur sales aa jayengi", "Myth: SEO ek hafte mein result deta hai"]},
+    {"type": "action", "heading": "Your task", "steps": ["Funnel aur basic terms seekho", "3 brands study karo jinko aap follow karte ho", "Ek local business ka persona likho"], "tools": ["Google Skillshop", "HubSpot Academy", "Google Trends", "Notion"], "task": "Ek business chuno (cafe, clinic ya apna idea). Uska persona, USP aur 3 channels likho jo use use karne chahiye."}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "hook_formulas": [
+  "Mistake hook: 'Most beginners get <topic> wrong'",
+  "Number hook: '<N> things about <topic> nobody tells you'",
+  "Myth-bust hook: 'Stop believing this about <topic>'",
+  "Before/after hook: 'From zero to <result> with <topic>'",
+  "Shortcut hook: '<topic> in 5 minutes, no experience needed'",
+  "Question hook: 'Why is your <thing> not working?'",
+  "Curiosity gap: 'The <topic> trick agencies charge for'",
+  "Checklist hook: 'Save this <topic> checklist before you start'",
+  "Story hook: 'A cafe owner did this and got <outcome>' (keep outcomes generic, never invent numbers)",
+  "Update hook: 'Google/Meta just changed this. Here is what to do'",
+  "Withhold hook: promise the payoff on slide 1, deliver the key piece on slide 3 so people keep swiping"
+ ],
+ "hashtag_strategy": [
+  "Use only 3-5 hashtags per post, all lowercase and hyper-relevant (mainstream social tool guidance recommends 3-5, not 30)",
+  "Structure: 1-2 broad (e.g. digitalmarketing), 2 niche for THIS lesson (e.g. seotips, googleadstips), 1 branded (digiirada)",
+  "Rotate the niche tags for every post, never paste the same set daily",
+  "Put target keywords in the caption text and on the slides too (Instagram search reads them)",
+  "No spammy or engagement-bait tags (e.g. fyp, followforfollow)"
+ ],
+ "carousel_rules": [
+  "Slide 1: one hook formula, max 8 words in the title, makes people swipe",
+  "Slide 2: promise what they will learn and why it matters",
+  "Middle slides: one idea per slide, concrete example or formula, no filler",
+  "Second to last: action slide with a practice task",
+  "Caption: first line repeats the hook, ends with a question to drive comments, asks to save and share",
+  "Optimise for SAVES and SHARES: checklists, frameworks, formulas, 'save this for later', 'send this to a friend who is starting'",
+  "Reels get reach through DM shares, carousels through saves; so end with a clear reason to save"
+ ]
+}
